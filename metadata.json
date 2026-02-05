@@ -1,0 +1,7 @@
+{
+  "name": "SELECTA TELEMETRIA",
+  "description": "App de gestión de ubicaciones y telemetría para Mittal con captura de fotos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
